@@ -44,7 +44,8 @@ object KeyCode {
     const val MOVE_END_OF_PAGE =             -26
     const val MOVE_START_OF_LINE =           -27
     const val MOVE_END_OF_LINE =             -28
-
+    const val AI_CHAT = -10055
+    
     const val CLIPBOARD_COPY =               -31
     const val CLIPBOARD_CUT =                -32
     const val CLIPBOARD_PASTE =              -33
